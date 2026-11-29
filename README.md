@@ -2,7 +2,7 @@
 
 Only players who have the escort quest when the NPC sets off get the credit. See who in your party lacks it, and ask them from the same window.
 
-For WoW Forever.
+For WoW Forever. Does one job: checks your party has the escort quest before it starts.
 
 ![An escort check beside the party frames: a green tick on Tankguy, red crosses on Healbot and Pip, and the Escort check window for Zimmix's Great Escape with the pointer on Ask and "Lacks it: Healbot, Pip"](docs/check.png)
 
@@ -18,7 +18,7 @@ In a party, Meio Escort opens by itself when a giver offers you an escort, when 
 
 ![The Escort check when everyone is ready: Tankguy and Healbot ticked, Pip offline, "Ready: everyone online has it"](docs/ready.png)
 
-Settings: Esc > Options > AddOns > MeioEscort, or `/meioescort settings`.
+Settings: Esc > Options > AddOns > MeioEscort, or `/meioescort settings`. New extras start off.
 
 - `/meioescort` (or `/escort`) - open the escort check
 - `/meioescort auto on|off` - open by itself near an escort in a party
