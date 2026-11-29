@@ -1,19 +1,20 @@
 # Meio Escort
 
-About to start an escort? See who in your party has the quest before the NPC sets off, and ask the rest in one click.
+Only players who have the escort quest when the NPC sets off get the credit. See who in your party lacks it, and ask them from the same window.
 
 For WoW Forever.
 
-![An escort check beside the party frames: a green tick on Tankguy, red crosses on Healbot and Pip, and the Escort check window for Missing In Action with an Ask button and "Lacks it: Healbot, Pip"](docs/check.png)
+![An escort check beside the party frames: a green tick on Tankguy, red crosses on Healbot and Pip, and the Escort check window for Zimmix's Great Escape with the pointer on Ask and "Lacks it: Healbot, Pip"](docs/check.png)
 
 ## What it does
 
-Only players with the escort quest when it starts get the credit. In a party, Meio Escort opens by itself when a giver offers you an escort, when you target its giver, or after you accept one.
+In a party, Meio Escort opens by itself when a giver offers you an escort, when you target its giver, or after you accept one.
 
 - Who has each escort, who lacks it and who is offline, with a tick or cross on each party frame
-- Share offers it to your party when the game lets you; Ask puts "Starting Missing In Action (escort): Healbot, Pip, grab it first" in your party chat box, for you to send
+- Share offers it to your party when the game lets you; Ask puts "Starting Zimmix's Great Escape (escort): Healbot, Pip, grab it first" in your party chat box, for you to send
 - A ready line once everyone online has it
-- 71 escorts known, Forever's own among them
+- 71 escorts known, Forever's own among them (Zimmix's Great Escape, Jom-jom's Escape)
+- Works beside Questie: Questie shows quest progress, Meio Escort checks the escort before it starts
 
 ![The Escort check when everyone is ready: Tankguy and Healbot ticked, Pip offline, "Ready: everyone online has it"](docs/ready.png)
 

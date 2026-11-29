@@ -1,6 +1,6 @@
 {
   "title": "Meio Escort",
-  "summary": "Shows who in your party has the escort quest before it starts, and asks the rest in one click.",
+  "summary": "See who in your party lacks the escort quest before the NPC sets off.",
   "cfCategory": "Quests & Leveling",
   "cfExtra": [],
   "wagoCategories": ["Quests & Leveling"],
