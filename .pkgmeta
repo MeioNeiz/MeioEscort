@@ -1,0 +1,12 @@
+package-as: MeioEscort
+
+move-folders:
+  MeioEscort/addons/MeioEscort: MeioEscort
+
+ignore:
+  - docs
+  - README.md
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

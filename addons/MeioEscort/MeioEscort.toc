@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: MeioEscort
+## Notes: Escort ready check: who in your party has the escort quest before the NPC sets off, with one click to share it and ticks on the party frames. /meioescort
+## Version: 0.1.0
+## Author: MeioNeiz
+## X-License: MIT
+## X-Website: https://github.com/MeioNeiz/MeioEscort
+## Category: Meio
+## IconTexture: Interface\Icons\Ability_Warrior_RallyingCry
+## AddonCompartmentFunc: MeioEscort_OnAddonCompartmentClick
+## SavedVariables: MeioEscortDB
+
+Data.lua
+Core.lua
+UI.lua
+Settings.lua
